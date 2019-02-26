@@ -3,7 +3,7 @@ https://developer.atlassian.com/blog/2016/02/best-way-to-store-dotfiles-git-bare
 
 ### Start here:
 ```
-git clone --bare <git-repo-url> $HOME/.cfg
+git clone --bare https://github.com/fgervais/dotfiles.git $HOME/.cfg
 alias config='/usr/bin/git --git-dir=$HOME/.cfg/ --work-tree=$HOME'
 ```
 => rename/backup .files
